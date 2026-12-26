@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm Huy (Kr4mpus)
+# 👋 Hi, I'm Kr4mpus
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8A2BE2&center=true&vCenter=true&width=460&lines=Security+%2F+Pentest%2FBA;Red+Team+Enthusiast;Breaking+things+to+understand+them)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8A2BE2&center=true&vCenter=true&width=460&lines=Security+%2F+Pentest;Red+Team+Enthusiast;Breaking+things+to+understand+them)](https://git.io/typing-svg)
 
 <p>
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh-8A2BE2?style=flat-square" />
@@ -27,8 +27,9 @@
   <img src="https://img.shields.io/badge/-SQLMap-282828?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/-Nmap-282828?style=for-the-badge&logo=nmap&logoColor=white" />
   <img src="https://img.shields.io/badge/-Python-282828?style=for-the-badge&logo=python&logoColor=yellow" />
-  <img src="https://img.shields.io/badge/-BurpSuite-282828?style=for-the-badge&logo=BurpsuitegoColor=white" />
-  <img src="https://img.shields.io/badge/-Windows-282828?style=for-the-badge&logo=Windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Elastic%20Stack-282828?style=for-the-badge&logo=elastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Suricata-282828?style=for-the-badge&logo=suricata&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Kibana-282828?style=for-the-badge&logo=kibana&logoColor=white" />
 </p>
 
 ---
@@ -38,6 +39,18 @@
 ### 🔹 Pentest
 
 <table>
+<tr>
+<td width="100%">
+
+**📚 OffSec Notes**
+A personal knowledge base of red team, pentest, and CTF techniques — Windows internals & privesc, DLL sideloading, Pass-the-Hash, COM/DCOM/RPC abuse, WMI, OWASP Top 10, CTF writeups, and custom-built tools.
+
+`Windows PrivEsc` · `Red Team` · `Web Security` · `CTF Writeups`
+
+👉 **[View Site](https://nqh1004.github.io/offsec-notes/)** · **[View Repo](https://github.com/nqh1004/offsec-notes)**
+
+</td>
+</tr>
 <tr>
 <td width="100%">
 
@@ -70,7 +83,7 @@ Research & implementation of a **Network Intrusion Detection System (NIDS)** usi
 
 **Stack:** Suricata · Elasticsearch · Kibana · Logstash
 
-**Attack Scenarios (Red Team):**
+**Attack Scenarios:**
 
 | Scenario | Technique |
 |---|---|
