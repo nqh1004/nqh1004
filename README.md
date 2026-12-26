@@ -27,8 +27,8 @@
   <img src="https://img.shields.io/badge/-SQLMap-282828?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/-Nmap-282828?style=for-the-badge&logo=nmap&logoColor=white" />
   <img src="https://img.shields.io/badge/-Python-282828?style=for-the-badge&logo=python&logoColor=yellow" />
-  <img src="https://img.shields.io/badge/-Suricata-282828?style=for-the-badge&logo=BurpsuitegoColor=white" />
-  <img src="https://img.shields.io/badge/-Kibana-282828?style=for-the-badge&logo=Windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/-BurpSuite-282828?style=for-the-badge&logo=BurpsuitegoColor=white" />
+  <img src="https://img.shields.io/badge/-Windows-282828?style=for-the-badge&logo=Windows&logoColor=white" />
 </p>
 
 ---
