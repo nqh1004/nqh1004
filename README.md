@@ -83,7 +83,7 @@ Research & implementation of a **Network Intrusion Detection System (NIDS)** usi
 
 **Stack:** Suricata · Elasticsearch · Kibana · Logstash
 
-**Attack Scenarios:**
+**Attack Scenarios (Red Team):**
 
 | Scenario | Technique |
 |---|---|
@@ -97,7 +97,6 @@ Research & implementation of a **Network Intrusion Detection System (NIDS)** usi
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=nqh1004&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="nqh1004's GitHub stats" width="48%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=nqh1004&theme=radical&hide_border=true" alt="nqh1004's streak stats" width="48%" />
 
 <br/><br/>
